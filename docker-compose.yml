@@ -1,7 +1,7 @@
 services:
   web:
     build: .
-    image: meprasad25/devops-lab-app:latest
+    image: shivam225/devops-lab-app:latest
     container_name: devops-lab-compose
     ports:
       - "5000:5000"
