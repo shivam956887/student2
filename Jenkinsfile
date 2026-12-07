@@ -5,7 +5,6 @@ pipeline {
         DOCKER_IMAGE = "shivam225/devops-lab-app"
         CONTAINER_NAME = "jenkins-deployed-app"
     }
-
     stages {
         stage('GitHub Source Code Checkout') {
             steps {
